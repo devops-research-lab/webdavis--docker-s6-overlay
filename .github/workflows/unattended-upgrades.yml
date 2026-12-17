@@ -1,6 +1,6 @@
 name: Unattended Upgrades - Rebuild and push images if base image updates are available
 jobs:
-  deploy:
+  upgrade:
     runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v4
